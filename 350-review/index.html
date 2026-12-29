@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#101010">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Royal Enfield Sri Lanka · Video review</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101010;color:#faf7f1;font:16px/1.42 RE,Arial,sans-serif;--grey:#bab8b3;--line:#383736;--red:#ed3c2e;--gold:#ffc45b;--green:#91deb0;color-scheme:dark}button,textarea{font:inherit;color:inherit}button{border:0;background:transparent;padding:0;cursor:pointer}button:disabled{cursor:default;opacity:.45}button:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:hover{color:white;filter:brightness(1.13)}[hidden]{display:none!important}
@@ -33,17 +33,19 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding-top:19px;font-si
 @media(max-width:560px){#logo{width:118px}.count>div{min-width:0;font-size:12px}.count{gap:10px}.count .btn{padding:9px 11px;min-height:39px}.count svg{display:none}h1{font-size:39px}.eyebrow{font-size:10px;margin-bottom:6px}.tabs button{padding:10px 0}.film .nm{font-size:12px}.still{aspect-ratio:1.15}.portrait .still{aspect-ratio:.88}.arrows button{width:36px;height:36px}.label{font-size:10px}.details>.row{font-size:13px}.decision .btn{min-height:46px}.details .title{font-size:19px!important}.mark{font-size:12px}#hint{font-size:13px}#duration{top:8px;right:8px}.count .btn{font-size:12px}.display{font-size:24px}}
 .block p:not(.title),.decision .muted,.note,dialog p{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.5;font-size:15px}.decision .muted{font-size:13px}.block .tagtext{font-size:14px!important}.portrait .still img{object-position:50% 55%}
 @media(max-width:560px){body:not(.portrait) .still{aspect-ratio:16/9}.film .nm{font-size:13px}.details,.decision{padding:16px}.count{gap:8px}.count .btn{padding:8px}.count>div{font-size:13px}}
+h1,h2,h3,.display{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:700;letter-spacing:.008em;font-synthesis:none}h1{font-size:clamp(31px,3.5vw,57px)}h2{font-size:clamp(24px,2vw,34px)}.intro>div{flex-shrink:0}.film .nm{font-weight:bold}.tabs button{font-size:16px}#fallback{font-size:14px;color:#ffc45b;text-underline-offset:4px;display:inline-block;margin-top:10px}#fallback[hidden]{display:none}
+@media(max-width:620px){.tabs button{font-size:13px}.film .nm{font-size:12px}h1{font-size:clamp(24px,7.5vw,37px)}}
 </style></head>
 <body>
 <section id="gate"><div class="dash"></div><h2 style="font:700 29px Arial">Royal Enfield Sri Lanka</h2><p id="loading" style="margin:14px 0">Opening the review…</p><button id="retry" class="btn" hidden>Try again</button></section>
 <div id="site" hidden>
-<header><div class="wrap row"><img id="logo" alt="Royal Enfield Sri Lanka"><div class="count"><div><span id="progress"></span><div class="track"><div id="fill"></div></div></div><button class="btn red" id="feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a3 3 0 0 1-3 3H9l-6 4V5a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3zM7 8h10M7 12h7"/></svg>Review reply</button></div></div></header>
-<main class="wrap"><div class="intro row"><div><div class="eyebrow">350 Series &nbsp; / &nbsp; For approval</div><h1>Social video review</h1></div>
+<header><div class="wrap row"><img id="logo" src="logo.png" alt="Royal Enfield Sri Lanka"><div class="count"><div><span id="progress"></span><div class="track"><div id="fill"></div></div></div><button class="btn red" id="feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a3 3 0 0 1-3 3H9l-6 4V5a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3zM7 8h10M7 12h7"/></svg>Review reply</button></div></div></header>
+<main class="wrap"><div class="intro row"><div><div class="eyebrow">350 Series &nbsp; / &nbsp; Cut 02 &nbsp; / &nbsp; For approval</div><h1>Social video review</h1></div>
 <nav aria-label="Platforms" class="tabs"><button data-tab="Videos">YouTube Videos<span>5</span></button><button data-tab="Shorts">YouTube Shorts<span>5</span></button><button data-tab="TikTok">TikTok<span>5</span></button></nav></div>
 <div class="grid">
 <section><div id="stage"><div id="backdrop"></div><video playsinline preload="metadata"></video><button id="play" aria-label="Play video"><span class="round"></span><span id="hint"></span></button><span id="duration"></span></div>
 <div class="watching row"><div><div id="index" class="label"></div><h2 id="name"></h2></div><div class="arrows"><button id="prev" aria-label="Previous video">‹</button><button id="next" aria-label="Next video">›</button></div></div>
-<div id="rail" aria-label="Choose a video"></div><p class="muted" id="shared"></p></section>
+<div id="rail" aria-label="Choose a video"></div><p class="muted" id="shared"></p><a id="fallback" target="_blank" rel="noopener" href="https://github.com/shewonshezy-code/re-sl-growth-plan/blob/main/350-review/README.md" hidden>Open the backup review on GitHub ↗</a></section>
 <aside><div class="details"><div class="row"><div id="date"></div><span class="chip" id="status"></span></div><div id="post"></div></div>
 <div class="decision"><div class="row"><div class="label">Your decision</div><button id="undo">Undo</button></div><div class="actions"><button class="btn red" id="approve">✓ &nbsp; Approve post</button><button class="btn" id="change">Request changes</button></div><p class="note" id="note"></p><p class="muted" id="help">Decisions stay in this browser. Use <b>Review reply</b> to share your feedback in the WhatsApp group.</p></div></aside></div>
 <footer class="row"><span>Royal Enfield Sri Lanka &nbsp; / &nbsp; 10 videos across 15 posts</span><span>Proposed YouTube schedule &nbsp;·&nbsp; 31 Dec 2026 – 9 Jan 2027 &nbsp;·&nbsp; 7 pm Sri Lanka time</span></footer>
@@ -52,36 +54,23 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding-top:19px;font-si
 <script>
 const $=s=>document.querySelector(s), txt=(s,t)=>$(s).textContent=t, video=$('video'), modal=$('#modal');
 const tabs={Videos:'YouTube Videos',Shorts:'YouTube Shorts',TikTok:'TikTok'},order={Videos:[0,1,2,3,4],Shorts:[1,2,3,4,0],TikTok:[1,2,3,4,0]};
-let p='Videos',i=0,key,board,answers={},stamp=0,storeName='re-sl-review-350-v1',cache=new Map(),ctrl;
+let p='Videos',i=0,board,answers={},stamp=0,storeName='re-sl-review-350-v2';
 const all=Object.keys(tabs).flatMap(t=>order[t].map(j=>t+j)),current=()=>p+i,film=()=>board.films[i],active=()=>film()[p];
 const codes={Videos:'YT',Shorts:'YS',TikTok:'TT'};
 function code(t,j){return codes[t]+'0'+(order[t].indexOf(j)+1)}
-async function unlock(name,signal){
- const req=await fetch('./'+name+'.bin',{signal,referrerPolicy:'no-referrer'});
- if(!req.ok)throw Error('network');
- const arr=new Uint8Array(await req.arrayBuffer());
- return crypto.subtle.decrypt({name:'AES-GCM',iv:arr.subarray(0,12),additionalData:new TextEncoder().encode(name)},key,arr.subarray(12))
-}
-async function start(){
+function start(){
  try{
- let frag=location.hash.slice(1);
- if(!/^[\w-]{43}$/.test(frag))throw Error('link');
- const bytes=Uint8Array.from(atob(frag.replace(/-/g,'+').replace(/_/g,'/')+'='),x=>x.charCodeAt(0));
- key=await crypto.subtle.importKey('raw',bytes,'AES-GCM',false,['decrypt']);
- board=JSON.parse(new TextDecoder().decode(await unlock('board')));
- for(const [family,src] of [['Cond',board.display],['RE',board.text]]){
-  try{let face=new FontFace(family,'url(data:font/ttf;base64,'+src+')');document.fonts.add(await face.load())}catch{}
- }
- $('#logo').src='data:image/png;base64,'+board.logo;
+ if(location.hash)try{history.replaceState(null,'',location.pathname+location.search)}catch{}
+ board={films:[{"name": "350 Lineup", "theme": "Which 350", "Videos": {"asset": "w0", "copy": {"Title": "Which Royal Enfield 350 Would You Ride? | Hunter, Classic, Meteor and Goan Classic", "Description": "The Hunter 350 takes the city. A flash of chrome introduces the Classic 350 in Signature White. Then the road opens up for the Meteor 350, before the Goan Classic 350 brings the colour.\n\nWhich one would you take out first, and where in Sri Lanka would you ride?", "Hashtags": "#RoyalEnfieldSriLanka #Hunter350 #Classic350 #Meteor350 #GoanClassic350"}, "seconds": 26, "date": "Thu 31 Dec 2026"}, "Shorts": {"asset": "p0", "copy": {"Title": "Which Royal Enfield 350 Would You Ride? | Hunter, Classic, Meteor or Goan Classic", "Description": "Four Royal Enfield 350s in 18 seconds. First the Hunter 350, then the Classic 350, Meteor 350 and Goan Classic 350.\n\nWhich one would you ride this weekend, and where in Sri Lanka would you go?", "Hashtags": "#Hunter350 #Classic350 #Meteor350 #GoanClassic350 #RoyalEnfieldSriLanka #Shorts"}, "seconds": 18, "date": "Sat 09 Jan 2027"}, "TikTok": {"asset": "p0", "copy": {"Caption": "One key for the weekend. Hunter, Classic, Meteor or Goan Classic? Tell us your pick. 👇", "Sinhala caption": "Weekend එකට එක bike එකක් තෝරගන්න ලැබුණොත්? Hunter, Classic, Meteor නැත්නම් Goan Classic? 👇", "Hashtags": "#Hunter350 #Classic350 #Meteor350 #GoanClassic350 #RoyalEnfieldSriLanka"}, "seconds": 18, "date": ""}}, {"name": "Hunter 350", "theme": "Mumbai Yellow", "Videos": {"asset": "w1", "copy": {"Title": "Royal Enfield Hunter 350 | The City Ride Starts Here", "Description": "From the switch on the handlebar to the front wheel, see the Hunter 350 up close before the crew rolls in. Watch for Mumbai Yellow against the mural.\n\nWhere does your crew meet before a ride?", "Hashtags": "#RoyalEnfieldSriLanka #Hunter350 #KeepHunting #RoyalEnfield"}, "seconds": 18, "date": "Sat 02 Jan 2027"}, "Shorts": {"asset": "p1", "copy": {"Title": "Royal Enfield Hunter 350 in Mumbai Yellow | Keep Hunting", "Description": "Look for the yellow ball, then watch the colour jump to the tank. The Hunter 350 in Mumbai Yellow takes the long way home from the court.\n\nWhere would you take it for a spin in Sri Lanka?", "Hashtags": "#Hunter350 #KeepHunting #RoyalEnfieldStreet #RoyalEnfieldSriLanka #RoyalEnfield #Shorts"}, "seconds": 14, "date": "Fri 01 Jan 2027"}, "TikTok": {"asset": "p1", "copy": {"Caption": "A yellow football, a flash of paint and the Hunter 350 in Mumbai Yellow. Who’s riding with you? ⚡", "Sinhala caption": "Hunter 350 එකේ Mumbai Yellow පාටට කැමති කවුද? එකට ride යන යාළුවාව tag කරන්න. ⚡", "Hashtags": "#Hunter350 #KeepHunting #RoyalEnfieldStreet #RoyalEnfieldSriLanka #RoyalEnfield"}, "seconds": 14, "date": ""}}, {"name": "Classic 350", "theme": "Signature White", "Videos": {"asset": "w2", "copy": {"Title": "Royal Enfield Classic 350 | Emerald and Signature White", "Description": "Follow the line from the round headlamp to the curve of the tank. Catch the Classic 350 in Emerald on the move, then take a closer look at Signature White.\n\nWhich finish would you choose?", "Hashtags": "#RoyalEnfieldSriLanka #Classic350 #StayTrueStayClassic #RoyalEnfield"}, "seconds": 18, "date": "Mon 04 Jan 2027"}, "Shorts": {"asset": "p2", "copy": {"Title": "Royal Enfield Classic 350 | From Chrome to Signature White", "Description": "The round headlamp, the tank badge and that familiar silhouette. A closer look at the Classic 350, ending in Signature White.\n\nWhich finish would you choose?", "Hashtags": "#Classic350 #StayTrueStayClassic #RidePure #RoyalEnfieldSriLanka #RoyalEnfield #Shorts"}, "seconds": 14, "date": "Sun 03 Jan 2027"}, "TikTok": {"asset": "p2", "copy": {"Caption": "Chrome up close. Signature White in the afternoon light. Which Classic 350 colour would you pick?", "Sinhala caption": "Classic 350 එකට ඔයා තෝරන්නේ Signature White ද, වෙන පාටක් ද?", "Hashtags": "#Classic350 #StayTrueStayClassic #RidePure #RoyalEnfieldSriLanka #RoyalEnfield"}, "seconds": 14, "date": ""}}, {"name": "Meteor 350", "theme": "The Long Way Home", "Videos": {"asset": "w3", "copy": {"Title": "Royal Enfield Meteor 350 | From the Showroom to the Hills", "Description": "A bend in the road, a glimpse of the tank under showroom lights and another stretch of open road. Take the long way home on the Meteor 350.\n\nWhich Sri Lankan route would you take at sunset?", "Hashtags": "#RoyalEnfieldSriLanka #Meteor350 #TakeItEasy #RoyalEnfieldCruising"}, "seconds": 22, "date": "Wed 06 Jan 2027"}, "Shorts": {"asset": "p3", "copy": {"Title": "Royal Enfield Meteor 350 | Take the Long Way Home", "Description": "A view over the handlebars, a bend in the road and a few more miles before home. Take it easy on the Meteor 350.\n\nWhich Sri Lankan road would you choose for a Sunday ride?", "Hashtags": "#Meteor350 #TakeItEasy #RoyalEnfieldCruising #RoyalEnfieldSriLanka #RoyalEnfield #Shorts"}, "seconds": 14, "date": "Tue 05 Jan 2027"}, "TikTok": {"asset": "p3", "copy": {"Caption": "Sunday morning on the Meteor 350. Are you taking the coast road or heading for the hills? 🌿", "Sinhala caption": "ඉරිදා උදේ Meteor 350 එකෙන් යමුද? මුහුද අයිනෙන් ද, කඳුකරයට ද? 🌿", "Hashtags": "#Meteor350 #TakeItEasy #RoyalEnfieldCruising #RoyalEnfieldSriLanka #RoyalEnfield"}, "seconds": 14, "date": ""}}, {"name": "Goan Classic 350", "theme": "Stay Wild", "Videos": {"asset": "w4", "copy": {"Title": "Royal Enfield Goan Classic 350 | Bobber Details in Motion", "Description": "High bars, a floating seat and a sculpted tank. Watch the Goan Classic 350 go from a studio close-up to a burst of colour on the move.\n\nWhich detail caught your eye first?", "Hashtags": "#RoyalEnfieldSriLanka #GoanClassic350 #StayWildStayClassic #RoyalEnfield"}, "seconds": 16, "date": "Fri 08 Jan 2027"}, "Shorts": {"asset": "p4", "copy": {"Title": "Royal Enfield Goan Classic 350 | A Colour for Every Mood", "Description": "From the spokes and high bars to the sweep of the tank, see the Goan Classic 350 up close and in motion.\n\nWould you go for purple or turquoise and orange?", "Hashtags": "#GoanClassic350 #StayWildStayClassic #RidePure #RoyalEnfieldSriLanka #RoyalEnfield #Shorts"}, "seconds": 12, "date": "Thu 07 Jan 2027"}, "TikTok": {"asset": "p4", "copy": {"Caption": "Purple tank or turquoise with a flash of orange? Pick your Goan Classic 350. 💜 🩵", "Sinhala caption": "Goan Classic 350 එකට ඔයාගේ තේරීම මොකක්ද? දම් පාට ද, තැඹිලි ඉරක් තියෙන නිල් පාට ද?", "Hashtags": "#GoanClassic350 #StayWildStayClassic #RidePure #RoyalEnfieldSriLanka #RoyalEnfield"}, "seconds": 12, "date": ""}}]};
  try{const saved=JSON.parse(localStorage.getItem(storeName)||'{}');for(let id of all)if(['ok','edit'].includes(saved?.[id]?.type))answers[id]=saved[id]}catch{}
  show('Videos',0);$('#gate').hidden=true;$('#site').hidden=false
  }catch(e){
- txt('#loading',e.message==='link'||e.name==='OperationError'?'Please open the complete review link, including everything after the #.':'The review could not load. Check your connection and try again in Safari or Chrome.');
+ txt('#loading','The review could not load. Please refresh the page.');
  $('#retry').hidden=false
  }
 }
-$('#retry').onclick=()=>location.reload();window.onhashchange=()=>location.reload();
-function img(k){return 'data:image/jpeg;base64,'+board.posters[k]}
+$('#retry').onclick=()=>location.reload();
+function img(k){return k+'.jpg'}
 function paint(){
  const n=all.filter(id=>answers[id]).length,answer=answers[current()],status=answer?.type||'';
  txt('#progress',n+'/15 reviewed');$('#fill').style.width=(n/15*100)+'%';
@@ -95,10 +84,10 @@ function save(){
  paint()
 }
 function show(tab,idx){
- stamp++;ctrl?.abort();video.pause();video.controls=false;video.removeAttribute('src');
+ stamp++;video.onerror=null;video.onplaying=null;$("#fallback").hidden=true;video.pause();video.controls=false;video.removeAttribute('src');
  p=tab;i=idx;let m=film(),a=active(),wide=p==='Videos',position=order[p].indexOf(i);
  document.body.classList.toggle('portrait',!wide);$('#backdrop').style.backgroundImage=wide?'none':'url('+img(a.asset)+')';
- video.poster=img(a.asset);video.load();$('#play').className='';$('#play').hidden=false;$('#play').disabled=false;txt('#hint','');$('#duration').hidden=false;
+ video.poster=img(a.asset);video.setAttribute('aria-label',m.name+' · '+tabs[p]);video.load();$('#play').className='';$('#play').hidden=false;$('#play').disabled=false;txt('#hint','');$('#duration').hidden=false;
  txt('#duration','0:'+Math.round(a.seconds).toString().padStart(2,'0'));
  document.querySelectorAll('[data-tab]').forEach(btn=>{btn.classList.toggle('active',btn.dataset.tab===p);btn.setAttribute('aria-pressed',btn.dataset.tab===p)});
  txt('#index',code(p,i)+'  /  '+(wide?'16:9':'9:16')+'  /  '+a.seconds+' sec');txt('#name',m.name);txt('#date',a.date?'Proposed · '+a.date:'TikTok · Date open');
@@ -120,19 +109,14 @@ function move(n){show(p,order[p][(order[p].indexOf(i)+n+5)%5])}
 $('#next').onclick=()=>move(1);$('#prev').onclick=()=>move(-1);
 document.querySelectorAll('[data-tab]').forEach(btn=>btn.onclick=()=>{if(p!==btn.dataset.tab)show(btn.dataset.tab,i)});
 $('#play').onclick=async()=>{
- let id=active().asset,s=stamp,btn=$('#play');ctrl=new AbortController();btn.disabled=true;btn.className='busy';txt('#hint','Loading video…');
+ let s=stamp,btn=$('#play');btn.disabled=true;btn.className='busy';txt('#hint','Loading video…');
+ const fail=()=>{if(s!==stamp)return;video.controls=false;btn.hidden=false;btn.disabled=false;btn.className='';txt('#hint','Tap to retry');$('#fallback').hidden=false};
+ video.onerror=fail;
+ video.onplaying=()=>{if(s!==stamp)return;btn.hidden=true;$('#duration').hidden=true;$('#fallback').hidden=true};
  try{
-  if(!cache.has(id)){
-   const raw=await unlock(id,ctrl.signal);if(s!==stamp)return;
-   if(cache.size>=3){let oldest=cache.keys().next().value;URL.revokeObjectURL(cache.get(oldest));cache.delete(oldest)}
-   cache.set(id,URL.createObjectURL(new Blob([raw],{type:'video/mp4'})))
-  }
-  if(s!==stamp)return;video.src=cache.get(id);video.controls=true;btn.hidden=true;$('#duration').hidden=true;
-  await video.play()
- }catch(e){
-  if(s!==stamp||e.name==='AbortError'||e.name==='NotAllowedError')return;
-  btn.hidden=false;btn.disabled=false;btn.className='';txt('#hint','Could not load. Tap to retry.')
- }
+   video.src=active().asset+'.mp4';video.controls=true;
+   await video.play()
+ }catch(e){if(e.name==='NotAllowedError'){btn.hidden=true;$('#duration').hidden=true}else fail()}
 };
 function pop(title,html){
  video.pause();txt('#heading',title);txt('#msg','');$('#dialogBody').innerHTML=html;
@@ -146,7 +130,7 @@ $('#change').onclick=()=>{
  txt('#ref',tabs[p]+' · '+film().name+' · '+code(p,i));$('textarea').value=answers[current()]?.note||'';$('#save').onclick=()=>{let note=$('textarea').value.trim();if(!note){txt('#msg','Please add a note first.');return}answers[current()]={type:'edit',note};save();modal.close()}
 }
 function summary(){
- let result=['*Royal Enfield Sri Lanka | 350 Series*'],num=all.filter(id=>answers[id]).length;
+ let result=['*Royal Enfield Sri Lanka | 350 Series • Cut 02*'],num=all.filter(id=>answers[id]).length;
  if(!num)return '';
  if(all.every(id=>answers[id]?.type==='ok'))return result[0]+'\n\nAll 15 posts approved for publishing across YouTube Videos, YouTube Shorts and TikTok, including the accompanying copy. Thank you!';
  result.push(num+' of 15 posts reviewed. Only the posts marked approved can go ahead.');
