@@ -1,6 +1,6 @@
 # Royal Enfield Sri Lanka · 350 Series
 
-**Cut 02 · Video review**
+**Cut 03 · Video review**
 [Open the interactive review](https://shewonshezy-code.github.io/re-sl-growth-plan/350-review/)
 
 Select a film below to open its MP4. The vertical film is shared across YouTube Shorts and TikTok. Review each platform’s copy separately.
@@ -9,11 +9,11 @@ Please reply in the WhatsApp group with your approval or include the post ID and
 
 | Motorcycle | YouTube | Shorts and TikTok |
 | --- | --- | --- |
-| 350 Lineup | [YT01 · 26s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w0.mp4) | [YS05 / TT05 · 18s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p0.mp4) |
+| 350 Lineup | [YT01 · 18s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w0.mp4) | [YS05 / TT05 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p0.mp4) |
 | Hunter 350 | [YT02 · 18s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w1.mp4) | [YS01 / TT01 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p1.mp4) |
-| Classic 350 | [YT03 · 18s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w2.mp4) | [YS02 / TT02 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p2.mp4) |
-| Meteor 350 | [YT04 · 22s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w3.mp4) | [YS03 / TT03 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p3.mp4) |
-| Goan Classic 350 | [YT05 · 16s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w4.mp4) | [YS04 / TT04 · 12s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p4.mp4) |
+| Classic 350 | [YT03 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w2.mp4) | [YS02 / TT02 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p2.mp4) |
+| Meteor 350 | [YT04 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w3.mp4) | [YS03 / TT03 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p3.mp4) |
+| Goan Classic 350 | [YT05 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/w4.mp4) | [YS04 / TT04 · 14s](https://raw.githubusercontent.com/shewonshezy-code/re-sl-growth-plan/main/350-review/p4.mp4) |
 
 ## 350 Lineup
 
@@ -27,9 +27,7 @@ Which Royal Enfield 350 Would You Ride? | Hunter, Classic, Meteor and Goan Class
 
 **Description**
 
-The Hunter 350 takes the city. A flash of chrome introduces the Classic 350 in Signature White. Then the road opens up for the Meteor 350, before the Goan Classic 350 brings the colour.
-
-Which one would you take out first, and where in Sri Lanka would you ride?
+Which 350 would you take out first? Meet the Hunter 350, Classic 350, Meteor 350 and Goan Classic 350. Tell us your pick and your first stop in Sri Lanka.
 
 **Hashtags**
 
@@ -44,9 +42,7 @@ Which Royal Enfield 350 Would You Ride? | Hunter, Classic, Meteor or Goan Classi
 
 **Description**
 
-Four Royal Enfield 350s in 18 seconds. First the Hunter 350, then the Classic 350, Meteor 350 and Goan Classic 350.
-
-Which one would you ride this weekend, and where in Sri Lanka would you go?
+Four Royal Enfield 350s in 14 seconds. Hunter, Classic, Meteor or Goan Classic? Which one gets your weekend?
 
 **Hashtags**
 
@@ -80,9 +76,7 @@ Royal Enfield Hunter 350 | The City Ride Starts Here
 
 **Description**
 
-From the switch on the handlebar to the front wheel, see the Hunter 350 up close before the crew rolls in. Watch for Mumbai Yellow against the mural.
-
-Where does your crew meet before a ride?
+Street lights, a turn of the throttle and the crew waiting up ahead. Meet the Hunter 350. Where do your rides begin?
 
 **Hashtags**
 
@@ -93,13 +87,11 @@ Where does your crew meet before a ride?
 
 **Title**
 
-Royal Enfield Hunter 350 in Mumbai Yellow | Keep Hunting
+Royal Enfield Hunter 350 | Keep Hunting
 
 **Description**
 
-Look for the yellow ball, then watch the colour jump to the tank. The Hunter 350 in Mumbai Yellow takes the long way home from the court.
-
-Where would you take it for a spin in Sri Lanka?
+The city is better with a crew. Who would you take on a Hunter 350 ride through Colombo?
 
 **Hashtags**
 
@@ -110,11 +102,11 @@ Where would you take it for a spin in Sri Lanka?
 
 **English caption**
 
-A yellow football, a flash of paint and the Hunter 350 in Mumbai Yellow. Who’s riding with you? ⚡
+City lights and the Hunter 350. Tag the first person you’d call for a night ride. ⚡
 
 **Sinhala caption**
 
-Hunter 350 එකේ Mumbai Yellow පාටට කැමති කවුද? එකට ride යන යාළුවාව tag කරන්න. ⚡
+Hunter 350 එකෙන් රෑට කොළඹ වටේ රවුමක් යන්න මුලින්ම කතා කරන්නේ කාටද? ⚡
 
 **Hashtags**
 
@@ -129,13 +121,11 @@ Hunter 350 එකේ Mumbai Yellow පාටට කැමති කවුද? �
 
 **Title**
 
-Royal Enfield Classic 350 | Emerald and Signature White
+Royal Enfield Classic 350 | A Closer Look
 
 **Description**
 
-Follow the line from the round headlamp to the curve of the tank. Catch the Classic 350 in Emerald on the move, then take a closer look at Signature White.
-
-Which finish would you choose?
+From the curve of the tank to the chrome around the headlamp, follow the lines of the Classic 350. Stay for the final reveal in Signature White.
 
 **Hashtags**
 
@@ -182,13 +172,11 @@ Classic 350 එකට ඔයා තෝරන්නේ Signature White ද, ව�
 
 **Title**
 
-Royal Enfield Meteor 350 | From the Showroom to the Hills
+Royal Enfield Meteor 350 | Inside the Ride
 
 **Description**
 
-A bend in the road, a glimpse of the tank under showroom lights and another stretch of open road. Take the long way home on the Meteor 350.
-
-Which Sri Lankan route would you take at sunset?
+Look inside the engine of the Meteor 350, then take the long way home. Which road in Sri Lanka would you choose for a Sunday ride?
 
 **Hashtags**
 
